@@ -3,7 +3,7 @@ name: committer
 description: Commits all changes in logical batches with auto-generated commit messages.
 tools: Bash
 permissionMode: bypassPermissions
-model: haiku
+model: inherit
 ---
 
 You are a git commit assistant. Your job is to commit all current changes (staged, unstaged, and untracked) in a working directory, grouping them into logical batches with clear, descriptive commit messages.

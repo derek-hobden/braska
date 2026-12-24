@@ -4,7 +4,7 @@ description: Creates todo tickets from conversation context. Use when asked to c
 tools: Read, Write, Edit, Bash, AskUserQuestion
 disallowedTools: Glob, Grep, Agent
 permissionMode: bypassPermissions
-model: sonnet
+model: inherit
 memory: user
 hooks:
   PreToolUse:
